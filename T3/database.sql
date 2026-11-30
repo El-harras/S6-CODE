@@ -51,10 +51,3 @@ INSERT INTO articles (titre, contenu, image, date_creation, categorie_id, auteur
 ('Le métier de développeur et ses principales missions', 'Le développeur crée des applications...', 'article-example.png', '2026-02-14 10:00:00', 1, 1),
 ('Design UI/UX : Les bases pour commencer', 'L’expérience utilisateur est primordiale...', 'article-example.png', '2026-02-15 14:30:00', 2, 1);
 
--- 3. Vérifier la présence des données insérées
-
---Exécutez une requête de sélection sur la table categories :
-SELECT * FROM categories;
-
-----Exécutez une requête de sélection sur la table articles :
-SELECT id, titre, date_creation, categorie_id, auteur_id FROM articles;
