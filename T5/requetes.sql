@@ -11,5 +11,4 @@ FROM
     JOIN categories c ON a.categorie_id = c.id
 ORDER BY
     a.date_creation DESC
-LIMIT
-    6;
+LIMIT 6;
