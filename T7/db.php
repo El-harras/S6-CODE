@@ -1,4 +1,5 @@
 <?php
+
 // Configuration PDO (Niveau N1)
 $host = '127.0.0.1';
 $dbname = 'blog_n1';
@@ -17,4 +18,5 @@ try {
 } catch (PDOException $e) {
     die("Erreur de connexion à la base de données : " . $e->getMessage());
 }
+
 ?>
