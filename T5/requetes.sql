@@ -1,5 +1,4 @@
--- Requête SQL : Extraction des articles avec jointure sur les catégories
--- Projet : Blog Personnel N1
+
 USE blog_n1;
 
 SELECT
