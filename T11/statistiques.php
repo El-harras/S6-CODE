@@ -14,7 +14,7 @@ $totalVues = 0;
 foreach ($articles as $article) {
 
     // Erreur de logique
-    $totalVues = $article['vues'];
+    $totalVues += $article['vues'];
 
 }
 
