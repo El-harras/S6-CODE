@@ -1,6 +1,6 @@
 # Veille technologique : Paramètres d'URL et méthode GET
 
-- **Auteur :** [Votre Prénom et Nom]
+- **Auteur :** EL HARRAS MOHAMED
 - **Session de réalisation :** S6
 - **Session préparée :** S7 — Page Détail et filtrage dynamique
 - **Lien public de la slide :** https://docs.google.com/presentation/d/1gB5PvZqA7iPGWNEKbCULaoEfRBLS3yTxKIJsEfE97pU/edit?usp=sharing
