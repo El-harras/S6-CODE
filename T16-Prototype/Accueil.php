@@ -76,7 +76,7 @@
             <div class="resume_projet">
                 <?php foreach ($projets as $projet): ?>
                     <div class="projet">
-                        <img src="images/<?= htmlspecialchars($projet['image']) ?>" alt="image de projet">
+                        <img src="images/<?= htmlspecialchars($projet['img']) ?>" alt="image de projet">
                         <div class="petit_definition">
                             <h2><?= htmlspecialchars($projet['titre']) ?></h2>
                             <p class="definition"><?= htmlspecialchars(mb_substr($projet['definition'], 0, 200)) ?></p>
