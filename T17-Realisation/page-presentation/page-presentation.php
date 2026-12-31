@@ -106,8 +106,8 @@
                 <?php foreach ($etapes as $etape): ?>
                     <div class="etapes">
                         <div class="rond"></div>
-                        <h4><?= htmlspecialchars($etape['option']) ?></h4>
-                        <p><?= htmlspecialchars(mb_substr($etape['action'], 0, 200)) ?></p>
+                        <h4><?= htmlspecialchars($etape['options']) ?></h4>
+                        <p><?= htmlspecialchars(mb_substr($etape['actions'], 0, 200)) ?></p>
                     </div>
                 <?php endforeach; ?>
             </div>

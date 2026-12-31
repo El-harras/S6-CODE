@@ -14,8 +14,8 @@ CREATE TABLE
 
 CREATE TABLE
     IF NOT EXISTS etapes (
-        option VARCHAR(50) NOT NULL,
-        action VARCHAR(250) NOT NULL
+        options VARCHAR(50) NOT NULL,
+        actions VARCHAR(250) NOT NULL
     );
 
 INSERT INTO
