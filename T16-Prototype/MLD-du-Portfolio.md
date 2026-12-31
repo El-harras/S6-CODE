@@ -4,7 +4,6 @@
     nom,
     description,
     image,
-    id_profil* (FK)
 )
 
 # PROJET (
@@ -14,5 +13,4 @@
     categorie,
     type,
     image,
-    id_profil* (FK)
 )
