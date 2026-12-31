@@ -8,20 +8,22 @@ USE Prototype;
 /*CREATE TABLE projets*/
 CREATE TABLE
     IF NOT EXISTS projets (
-        titre VARCHAR(50),
-        definition VARCHAR(250),
-        img VARCHAR(50),
-        objectif VARCHAR(50),
-        type VARCHAR(50)
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        titre VARCHAR(50) NOT NULL,
+        definition VARCHAR(250) NOT NULL,
+        img VARCHAR(50) NOT NULL,
+        objectif VARCHAR(50) NOT NULL,
+        type VARCHAR(50) NOT NULL
     );
 
 /*CREATE TABLE competences*/
 CREATE TABLE
     IF NOT EXISTS competences (
-        img VARCHAR(50),
-        alt VARCHAR(50),
-        longe VARCHAR(50),
-        role VARCHAR(50)
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        img VARCHAR(50) NOT NULL,
+        alt VARCHAR(50) NOT NULL,
+        longe VARCHAR(50) NOT NULL,
+        role VARCHAR(50) NOT NULL
     );
 
 /*INSERT les donne de les projets */
